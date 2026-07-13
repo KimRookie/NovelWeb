@@ -1,0 +1,147 @@
+.editorPage {
+  display: flex;
+  flex-direction: column;
+  height: 100vh; /* Takes full viewport height to act like an app */
+  background-color: #0a0a0f; /* Very dark background outside the canvas */
+}
+
+/* Toolbar */
+.toolbar {
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  background-color: var(--bg-secondary);
+  border-bottom: 1px solid var(--border-color);
+  flex-shrink: 0;
+}
+
+.backBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: none;
+  border: none;
+  color: var(--text-secondary);
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.backBtn:hover {
+  color: var(--text-primary);
+}
+
+.wordCount {
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.wordCount strong {
+  color: var(--text-primary);
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+}
+
+.saveDraftBtn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 16px;
+  height: 36px;
+  border-radius: 6px;
+  background-color: var(--overlay-bg);
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.saveDraftBtn:hover {
+  background-color: var(--overlay-bg-hover);
+}
+
+.publishBtn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 20px;
+  height: 36px;
+  border-radius: 6px;
+  background: var(--accent-color);
+  border: none;
+  color: var(--text-inverted);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.publishBtn:hover {
+  background: #fff;
+}
+
+/* Editor Background */
+.editorBackground {
+  flex: 1;
+  overflow-y: auto;
+  padding: 40px 0;
+  display: flex;
+  justify-content: center;
+}
+
+/* The Canvas itself */
+.canvasContainer {
+  width: 100%;
+  max-width: 800px;
+  background-color: var(--bg-secondary); /* Slightly lighter distinct canvas color */
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+  display: flex;
+  flex-direction: column;
+  min-height: 800px; /* Force minimum height for the paper look */
+  padding: 60px;
+}
+
+.titleInput {
+  background: transparent;
+  border: none;
+  color: var(--text-primary);
+  font-size: 32px;
+  font-weight: 800;
+  font-family: inherit;
+  margin-bottom: 24px;
+  outline: none;
+}
+
+.titleInput::placeholder {
+  color: var(--text-tertiary);
+}
+
+.divider {
+  border: none;
+  border-top: 1px solid var(--border-color);
+  margin-bottom: 40px;
+}
+
+.contentInput {
+  flex: 1;
+  background: transparent;
+  border: none;
+  color: var(--text-secondary);
+  font-size: 18px;
+  line-height: 1.8;
+  font-family: 'Pretendard', sans-serif;
+  resize: none;
+  outline: none;
+}
+
+.contentInput::placeholder {
+  color: rgba(255,255,255,0.15);
+}

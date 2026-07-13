@@ -1,0 +1,264 @@
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 24px 100px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+}
+
+.backBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: none;
+  border: none;
+  color: var(--text-secondary);
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.backBtn:hover {
+  color: var(--text-primary);
+}
+
+.deleteNovelBtn {
+  background: none;
+  border: 1px solid rgba(255, 60, 60, 0.3);
+  color: #ff4a4a;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.deleteNovelBtn:hover {
+  background: rgba(255, 60, 60, 0.1);
+}
+
+/* Novel Card */
+.novelCard {
+  display: flex;
+  gap: 32px;
+  background: var(--bg-secondary);
+  padding: 32px;
+  border-radius: 16px;
+  border: 1px solid var(--border-color);
+  margin-bottom: 48px;
+}
+
+.coverWrapper {
+  width: 160px;
+  height: 230px;
+  flex-shrink: 0;
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--bg-tertiary);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+.cover {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.coverPlaceholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-tertiary);
+  font-weight: 800;
+}
+
+.info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.meta {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.genreBadge, .statusBadge {
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.genreBadge {
+  background-color: var(--overlay-bg-hover);
+  color: var(--text-primary);
+}
+
+.statusBadge {
+  background: var(--accent-color);
+  color: var(--text-inverted);
+}
+
+.novelTitle {
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin-bottom: 16px;
+}
+
+.novelSynopsis {
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  white-space: pre-wrap;
+  margin-bottom: 24px;
+}
+
+.actions {
+  margin-top: auto;
+}
+
+.editNovelBtn {
+  background-color: var(--overlay-bg);
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.editNovelBtn:hover {
+  background-color: var(--overlay-bg-hover);
+}
+
+/* Episodes Section */
+.episodesSection {
+  background: var(--bg-secondary);
+  border-radius: 16px;
+  border: 1px solid var(--border-color);
+  padding: 32px;
+}
+
+.episodesHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.episodesHeader h2 {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.episodesHeader h2 span {
+  color: var(--accent-color);
+}
+
+.createBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--accent-color);
+  color: var(--text-inverted);
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.createBtn:hover {
+  filter: brightness(1.1);
+}
+
+.emptyState {
+  padding: 40px 0;
+  text-align: center;
+  color: var(--text-tertiary);
+  font-size: 15px;
+}
+
+.episodesList {
+  display: flex;
+  flex-direction: column;
+}
+
+.episodeItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 16px;
+  border-bottom: 1px solid var(--border-color);
+  transition: background 0.2s;
+}
+
+.episodeItem:hover {
+  background: rgba(255,255,255,0.02);
+}
+
+.epInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.epTitle {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.epMeta {
+  display: flex;
+  gap: 16px;
+  font-size: 12px;
+  color: var(--text-tertiary);
+}
+
+.epActions {
+  display: flex;
+  gap: 8px;
+}
+
+.actionBtn {
+  background: none;
+  border: none;
+  color: var(--text-secondary);
+  padding: 8px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.actionBtn:hover {
+  color: var(--text-primary);
+  background-color: var(--overlay-bg-hover);
+}
+
+.actionBtnDanger {
+  background: none;
+  border: none;
+  color: var(--text-secondary);
+  padding: 8px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.actionBtnDanger:hover {
+  color: #ff4a4a;
+  background: rgba(255, 60, 60, 0.1);
+}

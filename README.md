@@ -1,36 +1,50 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# NovelWeb (웹소설 플랫폼 프로토타입)
 
-## Getting Started
+React, TypeScript, Vite 기반으로 구축된 웹소설 독서 및 창작 플랫폼 프로토타입.
 
-First, run the development server:
+## 주요 기능
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+### 1. 독서 및 뷰어 환경 (Reader)
+- 개인화 설정: 사용자 선택에 따라 글자 크기 및 줄 간격 조절 가능.
+- 스마트 네비게이션: 스크롤 방향을 감지하여 아래로 스크롤할 때 네비게이션 UI를 숨기고, 위로 스크롤할 때 표시.
+- 이어보기 기능: 사용자가 마지막으로 읽은 회차와 읽기 기록을 O(1) 성능의 로컬 데이터 구조로 자동 관리하여 이어보기 지원.
+- 텍스트 드래그 최적화: 텍스트 드래그 동작과 뷰어 오버레이 UI의 클릭 이벤트 충돌을 차단하여 독서 환경 개선.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 2. 테마 모드 지원
+- 다크 모드: 야간 독서 시 눈을 보호하는 심야 모드.
+- 컴포트 모드: 눈의 피로를 줄이도록 설계된 밝은 톤의 종이 질감 테마.
+- 테마 스위치를 통해 단일 클릭으로 전환 가능.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 3. 작가 도구 및 대시보드 (Writer Dashboard)
+- 작품 및 회차 관리: 작가가 작품을 생성, 수정, 삭제하고 각 작품의 에피소드를 작성 및 편집하는 기능.
+- 임시저장 기능: 작성 중인 에피소드를 로컬에 임시로 저장 가능.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 4. 웹 접근성 (Accessibility) 최적화
+- 본문 바로가기: 키보드 사용자를 위해 헤더 영역을 건너뛰고 본문으로 이동하는 링크 제공.
+- 스크린리더 지원: 아이콘만 제공되는 모든 버튼에 aria-label을 부여하여 스크린리더 사용성 개선.
+- 포커스 및 모달 최적화: 모달형 레이아웃에 role="dialog" 및 aria-modal="true"를 적용하여 스크린리더가 모달 상태를 인지하도록 조치.
+- 자동 슬라이더 일시정지: 배너 영역 마우스 호버 시 캐러셀 자동 재생이 일시 정지되도록 구현.
 
-## Learn More
+## 기술 스택
+- Core: React, TypeScript
+- Build tool: Vite
+- Styling: Vanilla CSS (CSS Modules)
+- Icons: Lucide React
+- Router: React Router DOM
 
-To learn more about Next.js, take a look at the following resources:
+## 실행 방법
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1. 의존성 패키지 설치
+   ```bash
+   npm install
+   ```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+2. 개발 서버 실행
+   ```bash
+   npm run dev
+   ```
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+3. 프로덕션 빌드
+   ```bash
+   npm run build
+   ```
